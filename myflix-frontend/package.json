@@ -17,6 +17,7 @@
     "@angular/forms": "^22.3.4",
     "@angular/platform-browser": "^22.3.4",
     "@angular/router": "^22.3.4",
+    "@angular/service-worker": "^22.3.4",
     "@jsverse/transloco": "^8.4.0",
     "@jsverse/transloco-persist-lang": "^8.4.0",
     "hls.js": "^1.6.16",

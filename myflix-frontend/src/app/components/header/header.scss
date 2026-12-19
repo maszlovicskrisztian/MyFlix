@@ -6,6 +6,7 @@
   align-items: center;
   gap: 32px;
   padding: 16px clamp(20px, 5vw, 60px);
+  padding-top: calc(16px + env(safe-area-inset-top));
   background: var(--mf-bg);
 
   &__brand {
@@ -211,6 +212,7 @@
   .topbar {
     gap: 16px;
     padding: 12px 16px;
+    padding-top: calc(12px + env(safe-area-inset-top));
 
     &__nav {
       display: none;
