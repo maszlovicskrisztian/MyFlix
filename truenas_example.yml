@@ -22,6 +22,9 @@ services:
       - ADMIN_PASSWORD=<admin password>
       - JWT_SECRET=<jwt secret>
       - TMDB_API=<tmdb api read access token>
+      - NAS_HOST=<nas host IP>
+      - RADARR_PORT=<radarr applications port>
+      - RADARR_API_KEY=<radarr api key>
     volumes:
       - <path_to_media>:/media:ro
       - <path_to_data>:/data
