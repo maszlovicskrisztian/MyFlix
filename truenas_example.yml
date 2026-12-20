@@ -25,6 +25,7 @@ services:
       - NAS_HOST=<nas host IP>
       - RADARR_PORT=<radarr applications port>
       - RADARR_API_KEY=<radarr api key>
+      - CORS_ALLOWED_ORIGINS=<cors allowed origins>
     volumes:
       - <path_to_media>:/media:ro
       - <path_to_data>:/data
